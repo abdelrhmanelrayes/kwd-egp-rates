@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T01:11:31.907Z",
+  "fetchedAt": "2026-12-16T12:24:46.772Z",
   "midMarket": {
     "egpPerKwd": 173.6155,
     "kwdPerEgp": 0.0057599,
@@ -11,10 +11,10 @@
       "name": "البنك التجاري",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.005744,
+      "kwdPerEgp": 0.005748,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-16T01:10:43.136Z",
+      "updatedAt": "2026-12-16T12:23:45.127Z",
       "url": "https://www.cbk.com/ar/Rates--Markets/Foreign-Exchange-Rates"
     },
     {
@@ -44,10 +44,10 @@
       "name": "بنك الخليج",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.0057624,
+      "kwdPerEgp": 0.0057667,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-16T01:11:12.871Z",
+      "updatedAt": "2026-12-16T12:24:27.162Z",
       "url": "https://www.e-gulfbank.com/en/treasury/tools/exchange-rates/"
     },
     {
@@ -55,10 +55,10 @@
       "name": "بنك بوبيان",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.00598,
+      "kwdPerEgp": 0.005979,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-16T01:11:18.173Z",
+      "updatedAt": "2026-12-16T12:24:32.355Z",
       "url": "https://www.bankboubyan.com/en/exchange-rates"
     },
     {
@@ -66,10 +66,10 @@
       "name": "بنك الكويت الوطني",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.0058979,
+      "kwdPerEgp": 0.0058774,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-16T01:11:26.844Z",
+      "updatedAt": "2026-12-16T12:24:41.704Z",
       "url": "https://www.nbk.com/kuwait/personal/investments/currency-rates.html"
     },
     {
@@ -81,7 +81,7 @@
       "live": false,
       "estimated": true,
       "sourceNote": "تقديري حسب السوق (-0.5%)",
-      "updatedAt": "2026-12-16T01:11:31.865Z",
+      "updatedAt": "2026-12-16T12:24:46.724Z",
       "url": "https://www.almullaexchange.com/ar/country/send-money-to-egypt"
     }
   ]
