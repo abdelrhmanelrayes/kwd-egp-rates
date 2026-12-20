@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T06:19:28.197Z",
+  "fetchedAt": "2026-12-20T13:18:54.496Z",
   "midMarket": {
     "egpPerKwd": 173.6955,
     "kwdPerEgp": 0.0057572,
@@ -14,7 +14,7 @@
       "kwdPerEgp": 0.005758,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-20T06:18:37.107Z",
+      "updatedAt": "2026-12-20T13:18:01.376Z",
       "url": "https://www.cbk.com/ar/Rates--Markets/Foreign-Exchange-Rates"
     },
     {
@@ -25,7 +25,7 @@
       "kwdPerEgp": 0.005785,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-20T06:18:41.707Z",
+      "updatedAt": "2026-12-20T13:18:05.929Z",
       "url": "https://www.kfh.com/en/home/Personal/Tools-services/Currency-Rates.html"
     },
     {
@@ -44,10 +44,10 @@
       "name": "بنك الخليج",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.0057788,
+      "kwdPerEgp": 0.0058578,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-20T06:19:07.836Z",
+      "updatedAt": "2026-12-20T13:18:32.908Z",
       "url": "https://www.e-gulfbank.com/en/treasury/tools/exchange-rates/"
     },
     {
@@ -55,10 +55,10 @@
       "name": "بنك بوبيان",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.005922,
+      "kwdPerEgp": 0.005993,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-20T06:19:14.139Z",
+      "updatedAt": "2026-12-20T13:18:40.329Z",
       "url": "https://www.bankboubyan.com/en/exchange-rates"
     },
     {
@@ -69,7 +69,7 @@
       "kwdPerEgp": 0.007,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-20T06:19:23.307Z",
+      "updatedAt": "2026-12-20T13:18:49.609Z",
       "url": "https://www.nbk.com/kuwait/personal/investments/currency-rates.html"
     },
     {
@@ -81,7 +81,7 @@
       "live": false,
       "estimated": true,
       "sourceNote": "تقديري حسب السوق (-0.5%)",
-      "updatedAt": "2026-12-20T06:19:28.159Z",
+      "updatedAt": "2026-12-20T13:18:54.457Z",
       "url": "https://www.almullaexchange.com/ar/country/send-money-to-egypt"
     }
   ]
