@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-19T22:08:11.165Z",
+  "fetchedAt": "2026-12-20T00:57:21.470Z",
   "midMarket": {
-    "egpPerKwd": 173.6462,
-    "kwdPerEgp": 0.0057588,
-    "updatedUtc": "Sat, 19 Dec 2026 00:02:31 +0000"
+    "egpPerKwd": 173.6955,
+    "kwdPerEgp": 0.0057572,
+    "updatedUtc": "Sun, 20 Dec 2026 00:02:31 +0000"
   },
   "providers": [
     {
@@ -14,7 +14,7 @@
       "kwdPerEgp": 0.005758,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-19T22:07:22.525Z",
+      "updatedAt": "2026-12-20T00:56:35.283Z",
       "url": "https://www.cbk.com/ar/Rates--Markets/Foreign-Exchange-Rates"
     },
     {
@@ -23,9 +23,9 @@
       "type": "bank",
       "fee": 0,
       "kwdPerEgp": 0.005812,
-      "live": false,
-      "sourceNote": "آخر سعر محفوظ",
-      "updatedAt": "2026-12-19T18:25:18.544Z",
+      "live": true,
+      "sourceNote": "مباشر من موقع البنك",
+      "updatedAt": "2026-12-20T00:56:39.899Z",
       "url": "https://www.kfh.com/en/home/Personal/Tools-services/Currency-Rates.html"
     },
     {
@@ -47,7 +47,7 @@
       "kwdPerEgp": 0.0057788,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-19T22:07:51.515Z",
+      "updatedAt": "2026-12-20T00:57:02.828Z",
       "url": "https://www.e-gulfbank.com/en/treasury/tools/exchange-rates/"
     },
     {
@@ -58,7 +58,7 @@
       "kwdPerEgp": 0.006102,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-19T22:07:56.677Z",
+      "updatedAt": "2026-12-20T00:57:07.842Z",
       "url": "https://www.bankboubyan.com/en/exchange-rates"
     },
     {
@@ -69,7 +69,7 @@
       "kwdPerEgp": 0.0059138,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-19T22:08:06.117Z",
+      "updatedAt": "2026-12-20T00:57:16.557Z",
       "url": "https://www.nbk.com/kuwait/personal/investments/currency-rates.html"
     },
     {
@@ -77,11 +77,11 @@
       "name": "الملا للصرافة",
       "type": "exchange",
       "fee": 1.5,
-      "kwdPerEgp": 0.0057878,
+      "kwdPerEgp": 0.0057861,
       "live": false,
       "estimated": true,
       "sourceNote": "تقديري حسب السوق (-0.5%)",
-      "updatedAt": "2026-12-19T22:08:11.129Z",
+      "updatedAt": "2026-12-20T00:57:21.424Z",
       "url": "https://www.almullaexchange.com/ar/country/send-money-to-egypt"
     }
   ]
