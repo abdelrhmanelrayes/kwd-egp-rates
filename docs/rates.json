@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T06:23:40.876Z",
+  "fetchedAt": "2026-12-30T15:09:33.047Z",
   "midMarket": {
     "egpPerKwd": 173.0393,
     "kwdPerEgp": 0.005779,
@@ -11,10 +11,10 @@
       "name": "البنك التجاري",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.005797,
+      "kwdPerEgp": 0.005828,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-30T06:22:58.512Z",
+      "updatedAt": "2026-12-30T15:08:38.365Z",
       "url": "https://www.cbk.com/ar/Rates--Markets/Foreign-Exchange-Rates"
     },
     {
@@ -22,10 +22,10 @@
       "name": "بيت التمويل الكويتي",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.005813,
+      "kwdPerEgp": 0.005859,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-30T06:23:03.201Z",
+      "updatedAt": "2026-12-30T15:08:44.545Z",
       "url": "https://www.kfh.com/en/home/Personal/Tools-services/Currency-Rates.html"
     },
     {
@@ -47,7 +47,7 @@
       "kwdPerEgp": 0.0058248,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-30T06:23:21.120Z",
+      "updatedAt": "2026-12-30T15:09:13.535Z",
       "url": "https://www.e-gulfbank.com/en/treasury/tools/exchange-rates/"
     },
     {
@@ -55,10 +55,10 @@
       "name": "بنك بوبيان",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.005965,
+      "kwdPerEgp": 0.006068,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-30T06:23:26.455Z",
+      "updatedAt": "2026-12-30T15:09:18.726Z",
       "url": "https://www.bankboubyan.com/en/exchange-rates"
     },
     {
@@ -66,10 +66,10 @@
       "name": "بنك الكويت الوطني",
       "type": "bank",
       "fee": 0,
-      "kwdPerEgp": 0.0059184,
+      "kwdPerEgp": 0.0059392,
       "live": true,
       "sourceNote": "مباشر من موقع البنك",
-      "updatedAt": "2026-12-30T06:23:35.826Z",
+      "updatedAt": "2026-12-30T15:09:27.908Z",
       "url": "https://www.nbk.com/kuwait/personal/investments/currency-rates.html"
     },
     {
@@ -81,7 +81,7 @@
       "live": false,
       "estimated": true,
       "sourceNote": "تقديري حسب السوق (-0.5%)",
-      "updatedAt": "2026-12-30T06:23:40.847Z",
+      "updatedAt": "2026-12-30T15:09:33.008Z",
       "url": "https://www.almullaexchange.com/ar/country/send-money-to-egypt"
     }
   ]
